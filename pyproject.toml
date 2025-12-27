@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-sentiment-pipeline"
+version = "0.1.0"
+description = "LLM-powered sentiment feature engineering with caching, batching, retries, and a CLI."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Your Name"}]
+dependencies = [
+  "pandas>=2.0",
+  "requests>=2.31",
+  "python-dotenv>=1.0",
+  "tenacity>=8.2",
+  "diskcache>=5.6",
+  "tqdm>=4.66",
+]
+
+[project.scripts]
+llm-sentiment = "llm_sentiment_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.cache/
+.sentiment_cache/
+.env
+out*.csv
+*.log
+.DS_Store
